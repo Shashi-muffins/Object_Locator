@@ -1,0 +1,17 @@
+bind: "0.0.0.0:8000"
+worker_class: "uvicorn.workers.UvicornWorker"
+workers: 1
+
+# Increase if model load time is long
+timeout: 300
+graceful_timeout: 30
+
+loglevel: "info"
+accesslog: "/home/ec2-user/shashi_workspace/object_locator/logs/access.log"
+errorlog: "/home/ec2-user/shashi_workspace/object_locator/logs/error.log"
+
+limit_request_line: 8190
+limit_request_fields: 100
+limit_request_field_size: 8190
+
+preload_app: true
