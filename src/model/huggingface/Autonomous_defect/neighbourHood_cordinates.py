@@ -50,7 +50,7 @@ def process_vision_info(messages):
 
 
 # check for the working of API
-@app.get("/get_nearestElements")
+@app.get("")
 def get_nearest_elements():
     return {"message": "API working!"}
 
